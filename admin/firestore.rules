@@ -1,0 +1,79 @@
+rules_version = '2';
+
+// RstmMod serials - Firestore security rules
+// ============================================================
+// SETUP: neeche YOUR_ADMIN_EMAIL@example.com ko apne admin
+// email se badlo (wahi email jo Firebase Authentication me
+// admin user banate waqt use kiya tha, chhote aksharon me).
+// Phir ye poori file Firebase console > Firestore Database >
+// Rules me paste karke Publish karo. Detail SETUP.md me hai.
+//
+// Suraksha ka saar:
+// - Admin (login + sahi email): sab kuchh.
+// - Bina login: serial list/create/delete bilkul nahi.
+// - App bina login sirf apne serialHash wale EK document ko
+//   get kar sakta hai (document ID hi serial ka SHA-256 hash
+//   hai, isliye hash jaanne wala hi apna document pa sakta hai).
+// - App sirf deviceCode (khaali ho to naya, warna wahi purana),
+//   firstSeenAt (sirf pehli baar), lastSeenAt aur openCount
+//   (+1) badal sakta hai. status/app/note kabhi nahi.
+// - Band (disabled) serial par app update bhi nahi kar sakta.
+// - Baaki saari collections band hain.
+// ============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.token.email == 'YOUR_ADMIN_EMAIL@example.com';
+    }
+
+    // App ka update sirf tab, jab ye saari shartein poori hon.
+    function isAppSerialUpdate() {
+      let before = resource.data;
+      let after = request.resource.data;
+      return before.status == 'active'
+        // Sirf ye 4 field badal sakte hain, aur kuchh nahi.
+        && after.diff(before).affectedKeys()
+             .hasOnly(['deviceCode', 'firstSeenAt', 'lastSeenAt', 'openCount'])
+        // Device ek baar bandha to wahi rahega; khaali ho tabhi naya
+        // bandh sakta hai. App device khaali karke unbind nahi kar sakta.
+        && after.deviceCode is string
+        && after.deviceCode.size() >= 1
+        && after.deviceCode.size() <= 128
+        && (before.deviceCode == '' || before.deviceCode == after.deviceCode)
+        // Open count ek baar me sirf +1.
+        && before.openCount is int
+        && after.openCount is int
+        && after.openCount == before.openCount + 1
+        // Last seen server ka time hi hoga (serverTimestamp),
+        // phone ki ghadi se jhootha time nahi chalega.
+        && after.lastSeenAt == request.time
+        // First seen ya to pehli baar server time se set ho,
+        // ya jaisa tha waisa hi rahe. Badla nahi ja sakta.
+        && (
+          (before.firstSeenAt == null && after.firstSeenAt == request.time)
+          || after.firstSeenAt == before.firstSeenAt
+        );
+    }
+
+    match /serials/{serialHash} {
+      // Ek document get: admin, ya app apne hash se.
+      // Hash 64 akshar ka hex hona chahiye.
+      allow get: if isAdmin()
+        || serialHash.matches('^[a-f0-9]{64}$');
+
+      // List, banana, mitana: sirf admin. Bina login kabhi nahi.
+      allow list, create, delete: if isAdmin();
+
+      // Update: admin sab, app sirf upar wali tang sharton par.
+      allow update: if isAdmin() || isAppSerialUpdate();
+    }
+
+    // Iske alawa har collection, har document: band.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

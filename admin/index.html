@@ -4,58 +4,142 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="text-scale" content="scale">
-<title>RstmMod Admin</title>
 <meta name="description" content="Private RstmMod panel for serials, devices and app access.">
+<title>RstmMod Admin</title>
+<link rel="icon" href="logo.png">
 <style>
 :root{color-scheme:dark;--bg:#070907;--panel:#10130f;--panel2:#171c15;--line:#293026;--text:#f6f8f2;--muted:#aab3a4;--lime:#b5e501;--green:#2ee66b;--red:#ff6b5e;--amber:#ffbf47}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.45}
-button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(60rem 30rem at 85% -10%,rgba(181,229,1,.10),transparent 60%),var(--bg);color:var(--text);line-height:1.45}
+button,input,select{font:inherit}button{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+button:disabled{opacity:.55;cursor:wait}
+[hidden]{display:none!important}
 .layout{display:grid;grid-template-columns:17rem 1fr;min-height:100vh}
-aside{border-right:1px solid var(--line);padding:1.4rem 1.2rem;background:rgba(10,12,9,.82);backdrop-filter:blur(14px)}
-.brand{display:flex;gap:.85rem;align-items:center;margin-bottom:1.8rem}.brand img{width:3.6rem;height:3.6rem;object-fit:cover;border-radius:1rem;border:1px solid var(--line)}.brand b{font-size:1.25rem;letter-spacing:.01em}.brand span{display:block;color:var(--muted);font-size:.88rem}
-nav{display:grid;gap:.45rem}nav button{text-align:left;background:transparent;color:var(--muted);border:1px solid transparent;border-radius:.85rem;padding:.85rem .95rem;font-weight:600}nav button.active{background:linear-gradient(135deg,rgba(181,229,1,.18),rgba(46,230,107,.08));color:var(--text);border-color:var(--line)}nav button:hover{color:var(--text)}
-.side-note{margin-top:2rem;border:1px solid var(--line);border-radius:1.1rem;padding:1rem;color:var(--muted);font-size:.92rem;background:var(--panel)}.side-note b{color:var(--text)}
+aside{border-right:1px solid var(--line);padding:1.4rem 1.2rem;background:rgba(10,12,9,.82)}
+.brand{display:flex;gap:.85rem;align-items:center;margin-bottom:1.8rem}
+.brand img{width:3.6rem;height:3.6rem;object-fit:cover;border-radius:1rem;border:1px solid var(--line)}
+.brand b{font-size:1.25rem;letter-spacing:.01em}.brand span{display:block;color:var(--muted);font-size:.88rem}
+nav{display:grid;gap:.45rem}
+nav button{text-align:left;background:transparent;color:var(--muted);border:1px solid transparent;border-radius:.85rem;padding:.85rem .95rem;font-weight:600}
+nav button.active{background:linear-gradient(135deg,rgba(181,229,1,.18),rgba(46,230,107,.08));color:var(--text);border-color:var(--line)}
+nav button:hover{color:var(--text)}
+.side-note{margin-top:2rem;border:1px solid var(--line);border-radius:1.1rem;padding:1rem;color:var(--muted);font-size:.92rem;background:var(--panel)}
+.side-note b{color:var(--text)}
+.side-actions{margin-top:1rem;display:grid;gap:.6rem}
 main{padding:1.8rem;max-width:92rem;width:100%;margin:auto}
-.top{display:flex;justify-content:space-between;gap:1rem;align-items:flex-end;flex-wrap:wrap}.eyebrow{color:var(--lime);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}.top h1{margin:.2rem 0 0;font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;letter-spacing:-.03em}.top p{margin:.55rem 0 0;color:var(--muted);font-size:1.05rem;max-width:42rem}
-.primary{white-space:nowrap;background:linear-gradient(135deg,var(--lime),#7ee787);color:#101300;border:0;border-radius:999px;padding:.9rem 1.35rem;font-weight:800;box-shadow:0 .7rem 2rem rgba(181,229,1,.18)}.primary:hover{filter:brightness(1.05)}.ghost{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:.7rem 1.05rem;font-weight:650}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.6rem 0}.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:1.25rem;padding:1.2rem;box-shadow:0 1rem 2.5rem rgba(0,0,0,.22)}.card span{color:var(--muted);font-size:.92rem}.card strong{display:block;font-size:2.35rem;line-height:1.1;margin-top:.25rem;letter-spacing:-.03em}.card small{color:var(--muted)}
-.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1rem}.toolbar input,.toolbar select{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:.9rem;padding:.85rem 1rem}.toolbar input{flex:1;min-width:13rem}
-.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:1.25rem;background:rgba(16,19,15,.92);box-shadow:0 1.2rem 3rem rgba(0,0,0,.25)}table{width:100%;border-collapse:collapse;min-width:60rem}th,td{padding:1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.07em}tr:last-child td{border-bottom:0}tbody tr:hover{background:rgba(181,229,1,.035)}
-.serial{white-space:nowrap;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-weight:750;letter-spacing:.01em}.muted{color:var(--muted);font-size:.92rem}.pill{display:inline-block;border-radius:999px;padding:.24rem .65rem;font-size:.83rem;font-weight:800}.active-pill{background:#12351f;color:#7ee2a8}.disabled-pill{background:#3d1713;color:#ff9b91}.unused-pill{background:#332a10;color:#ffd47a}
-.actions{display:flex;gap:.42rem;flex-wrap:wrap}.actions button{white-space:nowrap;background:transparent;border:1px solid var(--line);color:var(--text);border-radius:999px;padding:.45rem .75rem;font-size:.9rem;font-weight:650}.actions button:hover{border-color:var(--lime)}
-dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:1.35rem;padding:1.5rem;width:min(34rem,calc(100vw - 2rem));box-shadow:0 2rem 5rem rgba(0,0,0,.5)}dialog::backdrop{background:rgba(0,0,0,.72)}dialog:modal{overscroll-behavior:contain}
-.field{display:grid;gap:.4rem;margin:.95rem 0}.field label{font-weight:700}.field input,.field select{background:#0b0e0a;border:1px solid var(--line);color:var(--text);border-radius:.9rem;padding:.9rem}.dialog-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.3rem;flex-wrap:wrap}
-.toast{position:fixed;right:1rem;bottom:1rem;background:#eaffb0;color:#141900;border-radius:1rem;padding:.95rem 1.05rem;font-weight:750;box-shadow:0 1rem 3rem rgba(0,0,0,.45);display:none;max-width:min(26rem,calc(100vw - 2rem));z-index:20}
-.login{position:fixed;inset:0;background:radial-gradient(50rem 28rem at 50% -10%,rgba(181,229,1,.18),transparent 60%),rgba(5,6,5,.96);display:grid;place-items:center;padding:1rem;z-index:10}.login-card{width:min(28rem,100%);background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:1.6rem;padding:1.8rem;text-align:center;box-shadow:0 2rem 5rem rgba(0,0,0,.5)}.login-card img{width:8rem;height:8rem;object-fit:cover;border-radius:1.35rem;border:1px solid var(--line)}.login-card h1{font-size:2rem;margin:1rem 0 .3rem;letter-spacing:-.02em}.login-card p{color:var(--muted)}.login-card .primary{width:100%;margin-top:.6rem}.login-card input{width:100%;background:#0b0e0a;border:1px solid var(--line);color:var(--text);border-radius:.9rem;padding:.95rem;margin-top:.8rem;text-align:left}.error{color:#ff9b91;min-height:1.4rem;font-weight:650}
-.hidden{display:none!important}
-@media(max-width:54rem){.layout{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--line);padding:1rem}nav{grid-template-columns:repeat(4,1fr)}nav button{text-align:center;padding:.7rem .4rem}.side-note{display:none}.stats{grid-template-columns:repeat(2,1fr)}main{padding:1.1rem}.brand{margin-bottom:1rem}}
-@media(max-width:34rem){.stats{grid-template-columns:1fr 1fr}.card strong{font-size:1.9rem}nav{grid-template-columns:repeat(2,1fr)}.top h1{font-size:2.1rem}}
+.top{display:flex;justify-content:space-between;gap:1rem;align-items:flex-end;flex-wrap:wrap}
+.eyebrow{color:var(--lime);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+.top h1{margin:.2rem 0 0;font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;letter-spacing:-.03em}
+.top p{margin:.55rem 0 0;color:var(--muted);font-size:1.05rem;max-width:42rem}
+.primary{white-space:nowrap;background:linear-gradient(135deg,var(--lime),#7ee787);color:#101300;border:0;border-radius:999px;padding:.9rem 1.35rem;font-weight:800;box-shadow:0 .7rem 2rem rgba(181,229,1,.18)}
+.primary:hover{filter:brightness(1.05)}
+.ghost{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:.7rem 1.05rem;font-weight:650}
+.ghost:hover{border-color:var(--lime)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.6rem 0}
+.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:1.25rem;padding:1.2rem;box-shadow:0 1rem 2.5rem rgba(0,0,0,.22)}
+.card span{color:var(--muted);font-size:.92rem}
+.card strong{display:block;font-size:2.35rem;line-height:1.1;margin-top:.25rem}
+.card small{color:var(--muted)}
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1rem}
+.toolbar input,.toolbar select{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:.85rem;padding:.8rem .95rem}
+.toolbar input{flex:1;min-width:12rem}
+.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:1.25rem;background:var(--panel)}
+table{width:100%;border-collapse:collapse;min-width:64rem}
+th,td{padding:.95rem 1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}
+tr:last-child td{border-bottom:0}
+.serial{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-weight:700;overflow-wrap:anywhere}
+.muted{color:var(--muted);font-size:.9rem}
+.pill{display:inline-block;border-radius:999px;padding:.2rem .65rem;font-size:.82rem;font-weight:700;white-space:nowrap}
+.active-pill{background:#12351f;color:#7ee2a8}
+.disabled-pill{background:#3d1713;color:#ff9b91}
+.unused-pill{background:#332a10;color:#ffd47a}
+.actions{display:flex;gap:.4rem;flex-wrap:wrap}
+.actions button{background:transparent;border:1px solid var(--line);color:var(--text);border-radius:999px;padding:.42rem .75rem;font-size:.88rem;font-weight:600}
+.actions button:hover{border-color:var(--lime)}
+.banner{border:1px solid #5a4a12;background:#241d08;color:#ffe1a1;border-radius:1rem;padding:1rem 1.1rem;margin-bottom:1rem}
+.banner.error{border-color:#5c211b;background:#2a100d;color:#ffc4bd}
+dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:1.3rem;padding:1.5rem;width:min(32rem,calc(100vw - 2rem))}
+dialog::backdrop{background:rgba(0,0,0,.72)}
+dialog:modal{overscroll-behavior:contain}
+dialog h2{margin-top:0}
+.field{display:grid;gap:.35rem;margin:.9rem 0}
+.field label{font-weight:650}
+.field input,.field select{background:#0b0e0a;border:1px solid var(--line);color:var(--text);border-radius:.85rem;padding:.82rem .95rem;width:100%}
+.field small{color:var(--muted)}
+.dialog-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.3rem;flex-wrap:wrap}
+.big-serial{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:1.45rem;font-weight:800;letter-spacing:.04em;text-align:center;background:#0b0e0a;border:1px dashed var(--lime);border-radius:1rem;padding:1.1rem .6rem;overflow-wrap:anywhere}
+.toast{position:fixed;right:1rem;bottom:1rem;background:#eaffb0;color:#141900;border-radius:1rem;padding:.9rem 1rem;font-weight:700;box-shadow:0 1rem 3rem rgba(0,0,0,.45);display:none;max-width:26rem;z-index:20}
+.gate{position:fixed;inset:0;background:radial-gradient(50rem 26rem at 50% -10%,rgba(181,229,1,.14),transparent 60%),#050605;display:grid;place-items:center;padding:1rem;z-index:10;overflow:auto}
+.gate-card{width:min(27rem,100%);background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:1.5rem;padding:1.8rem;text-align:center;box-shadow:0 2rem 5rem rgba(0,0,0,.5)}
+.gate-card img{width:7.5rem;height:7.5rem;object-fit:cover;border-radius:1.3rem;border:1px solid var(--line)}
+.gate-card h1{margin:.9rem 0 .3rem;font-size:1.7rem}
+.gate-card>p{color:var(--muted);margin:.2rem 0 1.2rem}
+.gate-card .field{text-align:left}
+.gate-card .primary{width:100%;padding:1rem}
+.gate-error{color:#ff9b91;font-weight:650;min-height:1.4em;margin:.8rem 0 0}
+.setup-steps{text-align:left;color:var(--muted);margin:0 0 1.1rem;padding-left:1.3rem;display:grid;gap:.45rem}
+.setup-steps b{color:var(--text)}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#0b0e0a;border:1px solid var(--line);border-radius:.4rem;padding:.08rem .35rem;font-size:.92em}
+@media(max-width:52rem){.layout{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--line)}nav{grid-template-columns:repeat(2,1fr)}.side-note{display:none}.stats{grid-template-columns:repeat(2,1fr)}main{padding:1rem}}
+@media(max-width:30rem){.stats{grid-template-columns:1fr}nav{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<div class="login" id="login">
-  <div class="login-card">
-    <img src="../rstmmod-avatar.png" alt="RstmMod logo">
+
+<!-- Setup screen: shown until firebase-config.js has a real config -->
+<div class="gate" id="setupGate" hidden>
+  <div class="gate-card">
+    <img src="logo.png" alt="RstmMod logo">
     <h1>RstmMod Admin</h1>
-    <p>Private panel for serials, devices and app access.</p>
-    <input id="tokenInput" type="password" autocomplete="off" placeholder="Paste your GitHub token" aria-label="GitHub token">
-    <button class="primary" id="signIn">Sign In</button>
-    <p class="error" id="loginError" role="alert"></p>
-    <p class="muted">Your token stays in this browser tab only. It is never saved in the panel or sent anywhere except GitHub.</p>
+    <p>Firebase is not connected yet. This panel shows no demo data. Finish the one-time setup, then reload this page.</p>
+    <ol class="setup-steps">
+      <li>Create a free Firebase project (Spark plan, no card).</li>
+      <li>Turn on <b>Authentication &gt; Email/Password</b> and add your admin user.</li>
+      <li>Create <b>Firestore</b> and publish <code>firestore.rules</code> with your admin email.</li>
+      <li>Add a <b>Web app</b> in Project settings and paste its config into <code>firebase-config.js</code>.</li>
+    </ol>
+    <p class="muted">Full step-by-step guide: <code>SETUP.md</code></p>
   </div>
 </div>
 
-<div class="layout hidden" id="app">
+<!-- Login screen -->
+<div class="gate" id="loginGate" hidden>
+  <div class="gate-card">
+    <img src="logo.png" alt="RstmMod logo">
+    <h1>RstmMod Admin</h1>
+    <p>Private panel for serials, devices and app access. Sign in with your admin account.</p>
+    <form id="loginForm" method="post" action="#">
+      <div class="field">
+        <label for="loginEmail">Admin email</label>
+        <input id="loginEmail" name="email" type="email" autocomplete="username" required>
+      </div>
+      <div class="field">
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" name="password" type="password" autocomplete="current-password" required>
+      </div>
+      <button class="primary" id="loginButton" type="submit">Sign In</button>
+      <p class="gate-error" id="loginError" role="alert"></p>
+    </form>
+  </div>
+</div>
+
+<div class="layout" id="appLayout" hidden>
   <aside>
-    <div class="brand"><img src="../rstmmod-avatar.png" alt=""><div><b>RstmMod</b><span>Admin Panel</span></div></div>
+    <div class="brand"><img src="logo.png" alt=""><div><b>RstmMod</b><span>Admin Panel</span></div></div>
     <nav aria-label="Panel sections">
-      <button class="active" data-filter="all">All Apps</button>
-      <button data-filter="raCut">raCut</button>
-      <button data-filter="raInsta">raInsta</button>
-      <button data-filter="devices">Devices</button>
+      <button type="button" class="active" data-filter="all">All Apps</button>
+      <button type="button" data-filter="raCut">raCut</button>
+      <button type="button" data-filter="raInsta">raInsta</button>
+      <button type="button" data-filter="devices">Devices</button>
     </nav>
-    <div class="side-note"><b>Private by design</b><br>Serials are stored hashed. A new serial is shown once when you create it, then only its last part stays visible.</div>
-    <div class="side-note"><b id="signedAs">Signed in</b><br><button class="ghost" id="signOut" style="margin-top:.7rem">Sign Out</button></div>
+    <div class="side-note"><b>Private by design</b><br>Only a hash of each serial is stored. The full serial is shown once, when you create it. Device codes show which phone used each serial.</div>
+    <div class="side-actions">
+      <button type="button" class="ghost" id="seedButton">Add 5 Ready raCut Serials</button>
+      <button type="button" class="ghost" id="signOutButton">Sign Out</button>
+      <p class="muted" id="signedInAs"></p>
+    </div>
   </aside>
 
   <main>
@@ -63,9 +147,9 @@ dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);bo
       <div>
         <div class="eyebrow">RstmMod Control</div>
         <h1>Serials and Devices</h1>
-        <p>Create a serial, see which device uses it, disable it, or reset its device.</p>
+        <p>Create a serial, see where it runs, disable it, or reset its device.</p>
       </div>
-      <button class="primary" id="newSerial">+ New Serial</button>
+      <button type="button" class="primary" id="newSerial">+ New Serial</button>
     </div>
 
     <section class="stats" aria-label="Summary">
@@ -75,204 +159,402 @@ dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);bo
       <div class="card"><span>Opened today</span><strong id="statToday">0</strong><small>Last seen today</small></div>
     </section>
 
+    <div class="banner error" id="loadError" role="alert" hidden></div>
+
     <div class="toolbar">
-      <input id="search" type="search" placeholder="Search person, device code, last part" aria-label="Search serials">
+      <input id="search" type="search" placeholder="Search note, last 4, device code" aria-label="Search serials">
       <select id="statusFilter" aria-label="Filter by status">
-        <option value="all">All status</option><option value="active">Active</option><option value="disabled">Disabled</option><option value="unused">Unused</option>
+        <option value="all">All status</option>
+        <option value="active">Active</option>
+        <option value="unused">Unused</option>
+        <option value="disabled">Disabled</option>
       </select>
-      <button class="ghost" id="refresh">Refresh</button>
     </div>
 
     <div class="tablewrap">
       <table>
-        <thead><tr><th>Serial</th><th>App</th><th>Status</th><th>Device</th><th>First opened</th><th>Last opened</th><th>Actions</th></tr></thead>
-        <tbody id="rows"></tbody>
+        <thead><tr>
+          <th>Serial</th><th>App</th><th>Status</th><th>Device</th>
+          <th>First opened</th><th>Last opened</th><th>Opens</th><th>Actions</th>
+        </tr></thead>
+        <tbody id="rows"><tr><td colspan="8" class="muted">Loading serials...</td></tr></tbody>
       </table>
     </div>
-    <p class="muted" id="saveState">Data is saved in your GitHub repo after every change.</p>
+    <p class="muted">Live data from Firestore. A serial that is active but never used shows as Unused.</p>
   </main>
 </div>
 
 <dialog id="createDialog" aria-labelledby="createTitle">
   <h2 id="createTitle">New Serial</h2>
-  <div class="field"><label for="appSelect">App</label>
-    <select id="appSelect"><option>raCut</option><option>raInsta</option></select></div>
-  <div class="field"><label for="personInput">Person or note</label>
-    <input id="personInput" placeholder="Example: Ahmed, paid user"></div>
-  <div class="field"><label for="deviceInput">Device code, optional</label>
-    <input id="deviceInput" placeholder="Leave empty to bind on first use"></div>
-  <div class="dialog-actions">
-    <button class="ghost" id="cancelCreate">Cancel</button>
-    <button class="primary" id="createSerial">Create Serial</button>
-  </div>
+  <form id="createForm" method="post" action="#">
+    <div class="field"><label for="appSelect">App</label>
+      <select id="appSelect" name="app"><option>raCut</option><option>raInsta</option></select></div>
+    <div class="field"><label for="noteInput">Person or note</label>
+      <input id="noteInput" name="note" placeholder="Example: Ahmed, paid user" maxlength="120"></div>
+    <div class="field"><label for="deviceInput">Device code (optional)</label>
+      <input id="deviceInput" name="deviceCode" placeholder="Leave empty to bind on first use" maxlength="128">
+      <small>If you leave this empty, the first phone that uses the serial becomes its device.</small></div>
+    <p class="gate-error" id="createError" role="alert"></p>
+    <div class="dialog-actions">
+      <button type="button" class="ghost" id="cancelCreate">Cancel</button>
+      <button type="submit" class="primary" id="createSerial">Create Serial</button>
+    </div>
+  </form>
 </dialog>
 
 <dialog id="createdDialog" aria-labelledby="createdTitle">
   <h2 id="createdTitle">Serial Created</h2>
-  <p class="muted">Copy it now. For safety, the full serial will not be shown again.</p>
-  <div class="field"><input id="createdSerial" readonly aria-label="Created serial"></div>
+  <p>Copy it now. For safety only its hash is saved, so this full serial will <b>not</b> be shown again.</p>
+  <div class="big-serial" id="createdSerial"></div>
   <div class="dialog-actions">
-    <button class="ghost" id="closeCreated">Close</button>
-    <button class="primary" id="copyCreated">Copy Serial</button>
+    <button type="button" class="ghost" id="copyCreated">Copy Serial</button>
+    <button type="button" class="primary" id="closeCreated">Done</button>
+  </div>
+</dialog>
+
+<dialog id="confirmDialog" aria-labelledby="confirmTitle">
+  <h2 id="confirmTitle">Are you sure?</h2>
+  <p id="confirmText"></p>
+  <div class="dialog-actions">
+    <button type="button" class="ghost" id="cancelConfirm">Cancel</button>
+    <button type="button" class="primary" id="doConfirm">Yes, do it</button>
   </div>
 </dialog>
 
 <div class="toast" id="toast" role="status"></div>
 
-<script>
-const OWNER = "TechXtra";
-const REPO = "RstmMod-Apps";
-const DATA_PATH = "admin-data.json";
-let token = sessionStorage.getItem("rstmmod-token") || "";
-let dataSha = "";
-let data = {apps:["raCut","raInsta"], serials:[]};
-let appFilter = "all";
+<script src="firebase-config.js"></script>
+<script type="module">
+const $ = (id) => document.getElementById(id);
+const cfg = window.RSTM_FIREBASE_CONFIG || {};
+const adminEmail = (window.RSTM_ADMIN_EMAIL || "").trim().toLowerCase();
+const adminEmailIsSet = adminEmail && !adminEmail.includes("your_") && !adminEmail.endsWith("@example.com");
+const configIsSet = ["apiKey", "authDomain", "projectId", "appId"].every(
+  (k) => typeof cfg[k] === "string" && cfg[k] && !cfg[k].includes("PASTE_")
+);
 
-const $ = s => document.querySelector(s);
-const rows = $("#rows"), toast = $("#toast");
-function showToast(text){toast.textContent=text;toast.style.display="block";setTimeout(()=>toast.style.display="none",4200)}
-function escapeHtml(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function fmtTime(v){
-  if(!v) return "Never";
-  const d = new Date(v);
-  return isNaN(d) ? v : d.toLocaleString("en-GB",{day:"numeric",month:"short",year:"numeric",hour:"numeric",minute:"2-digit"});
+// The 5 ready raCut serials made earlier. Only their hashes are kept
+// here, same as in racut-config.json, so those serials keep working.
+const SEED_SERIALS = [
+  { hash: "b9bbf9c62c4ece76d592dca4039b2e62d0381f979964cd0a7be0b0df219a762d", last4: "T9C9" },
+  { hash: "58c292236a729778d3f7bfb539fbb54b852f69c554bcede2a2b02ec91e575494", last4: "RTYK" },
+  { hash: "f021fc222c788bd849cf57f6dc0e7f4c2604ddd5d10f04807f8809dc7728b501", last4: "6XH5" },
+  { hash: "346c76c8c2edc637ea883f4704d4d91f82a149f6b321fe7bf6dd79c0c21fefd6", last4: "3VTT" },
+  { hash: "83c76e3fdef65507a1609d07f0e06eb3f7df126b851b36b5e23b45661b0b56a7", last4: "ZFKD" }
+];
+
+let toastTimer;
+function showToast(text) {
+  const t = $("toast");
+  t.textContent = text;
+  t.style.display = "block";
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.style.display = "none"; }, 4200);
 }
-async function gh(path, options={}){
-  const res = await fetch("https://api.github.com"+path, {
-    ...options,
-    headers:{Accept:"application/vnd.github+json", Authorization:"Bearer "+token, "X-GitHub-Api-Version":"2022-11-28", ...(options.headers||{})}
+function esc(v) {
+  return String(v ?? "").replace(/[&<>"']/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+function fmtTime(v) {
+  if (!v) return "Never";
+  const d = typeof v.toDate === "function" ? v.toDate() : new Date(v);
+  if (isNaN(d)) return "Never";
+  return d.toLocaleString(undefined, {
+    day: "numeric", month: "short", year: "numeric",
+    hour: "numeric", minute: "2-digit"
   });
-  if(!res.ok) throw new Error("GitHub said no ("+res.status+"). Check the token and its repo access.");
-  return res.json();
 }
-async function loadData(){
-  const file = await gh(`/repos/${OWNER}/${REPO}/contents/${DATA_PATH}`);
-  dataSha = file.sha;
-  data = JSON.parse(decodeURIComponent(escape(atob(file.content.replace(/\n/g,"")))));
-  render();
+function isToday(v) {
+  if (!v) return false;
+  const d = typeof v.toDate === "function" ? v.toDate() : new Date(v);
+  const n = new Date();
+  return d.getFullYear() === n.getFullYear() && d.getMonth() === n.getMonth() && d.getDate() === n.getDate();
 }
-async function saveData(message){
-  $("#saveState").textContent = "Saving to GitHub...";
-  const content = btoa(unescape(encodeURIComponent(JSON.stringify(data,null,2)+"\n")));
-  const out = await gh(`/repos/${OWNER}/${REPO}/contents/${DATA_PATH}`, {
-    method:"PUT",
-    body:JSON.stringify({message, content, sha:dataSha})
+function displayStatus(s) {
+  if (s.status === "disabled") return "disabled";
+  if (!s.deviceCode && !(s.openCount > 0)) return "unused";
+  return "active";
+}
+
+if (!configIsSet) {
+  $("setupGate").hidden = false;
+} else {
+  init().catch((e) => {
+    $("setupGate").hidden = false;
+    console.error(e);
   });
-  dataSha = out.content.sha;
-  $("#saveState").textContent = "Saved in your GitHub repo.";
 }
-async function signIn(){
-  token = $("#tokenInput").value.trim() || token;
-  $("#loginError").textContent = "";
-  if(!token){$("#loginError").textContent="Paste your GitHub token first.";return}
-  try{
-    const user = await gh("/user");
-    if(user.login !== OWNER) throw new Error("This panel is only for "+OWNER+".");
-    sessionStorage.setItem("rstmmod-token", token);
-    $("#signedAs").textContent = "Signed in as "+user.login;
-    await loadData();
-    $("#login").classList.add("hidden");
-    $("#app").classList.remove("hidden");
-  }catch(e){
-    $("#loginError").textContent = e.message;
+
+async function init() {
+  const { initializeApp } = await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js");
+  const authMod = await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js");
+  const fsMod = await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js");
+  const app = initializeApp(cfg);
+  const auth = authMod.getAuth(app);
+  const db = fsMod.getFirestore(app);
+  const serialsRef = fsMod.collection(db, "serials");
+
+  let serials = [];
+  let appFilter = "all";
+  let unsubscribe = null;
+  let confirmAction = null;
+
+  authMod.onAuthStateChanged(auth, (user) => {
+    if (unsubscribe) { unsubscribe(); unsubscribe = null; }
+    if (!user) {
+      $("appLayout").hidden = true;
+      $("loginGate").hidden = false;
+      return;
+    }
+    if (adminEmailIsSet && (user.email || "").toLowerCase() !== adminEmail) {
+      $("loginError").textContent = "This account is not the admin. Sign in with the admin email.";
+      authMod.signOut(auth);
+      return;
+    }
+    $("loginGate").hidden = true;
+    $("appLayout").hidden = false;
+    $("signedInAs").textContent = "Signed in as " + user.email;
+    $("loadError").hidden = true;
+    const q = fsMod.query(serialsRef, fsMod.orderBy("createdAt", "desc"));
+    unsubscribe = fsMod.onSnapshot(q, (snap) => {
+      serials = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+      render();
+    }, (err) => {
+      console.error(err);
+      const box = $("loadError");
+      box.hidden = false;
+      box.textContent = err.code === "permission-denied"
+        ? "Firestore refused access. Check that firestore.rules is published and the admin email inside it matches the email you signed in with."
+        : "Could not load serials: " + err.message;
+      $("rows").innerHTML = '<tr><td colspan="8" class="muted">No serials loaded.</td></tr>';
+    });
+  });
+
+  $("loginForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const btn = $("loginButton");
+    btn.disabled = true;
+    btn.textContent = "Signing in...";
+    $("loginError").textContent = "";
+    try {
+      await authMod.signInWithEmailAndPassword(
+        auth, $("loginEmail").value.trim(), $("loginPassword").value);
+      $("loginPassword").value = "";
+    } catch (err) {
+      console.error(err);
+      $("loginError").textContent =
+        (err.code === "auth/invalid-credential" || err.code === "auth/wrong-password" || err.code === "auth/user-not-found")
+          ? "Wrong email or password. Use the admin user you made in Firebase Authentication."
+          : err.code === "auth/operation-not-allowed"
+            ? "Email/Password sign-in is off. Turn it on in Firebase Authentication, then try again."
+            : "Sign-in failed: " + err.message;
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "Sign In";
+    }
+  });
+
+  $("signOutButton").addEventListener("click", () => authMod.signOut(auth));
+
+  function render() {
+    const q = $("search").value.trim().toLowerCase();
+    const sf = $("statusFilter").value;
+    const list = serials.filter((s) => {
+      const st = displayStatus(s);
+      const hay = [s.note, s.serialLast4, s.deviceCode, s.app, s.id].join(" ").toLowerCase();
+      return (appFilter === "all" || appFilter === "devices" || s.app === appFilter)
+        && (appFilter !== "devices" || !!s.deviceCode)
+        && (sf === "all" || sf === st)
+        && hay.includes(q);
+    });
+    $("rows").innerHTML = list.map((s) => {
+      const st = displayStatus(s);
+      const label = st[0].toUpperCase() + st.slice(1);
+      return `<tr>
+        <td><div class="serial">RSTM-••••-••••-${esc(s.serialLast4 || "????")}</div>
+            <div class="muted">${esc(s.note || "No note")}</div></td>
+        <td>${esc(s.app || "-")}</td>
+        <td><span class="pill ${st}-pill">${label}</span></td>
+        <td>${s.deviceCode
+          ? `<div class="serial">${esc(s.deviceCode)}</div>`
+          : '<span class="muted">Not linked yet</span>'}</td>
+        <td>${esc(fmtTime(s.firstSeenAt))}</td>
+        <td>${esc(fmtTime(s.lastSeenAt))}</td>
+        <td>${Number(s.openCount || 0)}</td>
+        <td><div class="actions">
+          <button type="button" data-act="toggle" data-id="${esc(s.id)}">${s.status === "disabled" ? "Enable" : "Disable"}</button>
+          <button type="button" data-act="reset" data-id="${esc(s.id)}">Reset Device</button>
+        </div></td>
+      </tr>`;
+    }).join("") || '<tr><td colspan="8" class="muted">No serials found. Create one with New Serial, or add the 5 ready raCut serials.</td></tr>';
+
+    $("statTotal").textContent = serials.length;
+    $("statActive").textContent = serials.filter((s) => s.status === "active").length;
+    $("statDevices").textContent = serials.filter((s) => s.deviceCode).length;
+    $("statToday").textContent = serials.filter((s) => isToday(s.lastSeenAt)).length;
   }
-}
-function pill(status){return `<span class="pill ${status}-pill">${status[0].toUpperCase()+status.slice(1)}</span>`}
-function render(){
-  const q = $("#search").value.toLowerCase();
-  const sf = $("#statusFilter").value;
-  const list = data.serials.filter(s =>
-    (appFilter==="all" || appFilter==="devices" || s.app===appFilter) &&
-    (appFilter!=="devices" || s.deviceCode) &&
-    (sf==="all" || s.status===sf) &&
-    JSON.stringify(s).toLowerCase().includes(q)
-  );
-  rows.innerHTML = list.map(s => {
-    const i = data.serials.indexOf(s);
-    return `<tr>
-      <td><div class="serial">RSTM-••••-••••-${escapeHtml(s.last4||"????")}</div><div class="muted">${escapeHtml(s.person||"")}</div></td>
-      <td>${escapeHtml(s.app)}</td><td>${pill(s.status)}</td>
-      <td><div class="serial">${escapeHtml(s.deviceCode||"Not linked yet")}</div></td>
-      <td>${fmtTime(s.firstOpenedAt)}</td><td>${fmtTime(s.lastOpenedAt)}</td>
-      <td><div class="actions">
-        <button data-act="toggle" data-i="${i}">${s.status==="disabled"?"Enable":"Disable"}</button>
-        <button data-act="reset" data-i="${i}">Reset Device</button>
-      </div></td></tr>`;
-  }).join("") || `<tr><td colspan="7">No serials found.</td></tr>`;
-  $("#statTotal").textContent = data.serials.length;
-  $("#statActive").textContent = data.serials.filter(s=>s.status==="active").length;
-  $("#statDevices").textContent = data.serials.filter(s=>s.deviceCode).length;
-  const today = new Date().toDateString();
-  $("#statToday").textContent = data.serials.filter(s=>s.lastOpenedAt && new Date(s.lastOpenedAt).toDateString()===today).length;
-}
-document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>{
-  document.querySelectorAll("nav button").forEach(x=>x.classList.remove("active"));
-  b.classList.add("active"); appFilter=b.dataset.filter; render();
-}));
-$("#search").addEventListener("input",render);
-$("#statusFilter").addEventListener("change",render);
-$("#refresh").addEventListener("click",async()=>{await loadData();showToast("Panel refreshed.")});
-rows.addEventListener("click",async e=>{
-  const b=e.target.closest("button"); if(!b)return;
-  const s=data.serials[Number(b.dataset.i)];
-  try{
-    if(b.dataset.act==="toggle"){
-      s.status = s.status==="disabled" ? (s.deviceCode?"active":"unused") : "disabled";
-      await saveData("Admin panel: "+s.status+" serial ending "+s.last4);
-      showToast("Serial ending "+s.last4+" is now "+s.status+".");
-    }
-    if(b.dataset.act==="reset"){
-      s.deviceCode=""; s.firstOpenedAt=""; s.lastOpenedAt="";
-      if(s.status==="active") s.status="unused";
-      await saveData("Admin panel: reset device for serial ending "+s.last4);
-      showToast("Device reset for serial ending "+s.last4+".");
-    }
-  }catch(err){showToast(err.message); await loadData();}
-  render();
-});
-const createDialog=$("#createDialog"), createdDialog=$("#createdDialog");
-$("#newSerial").addEventListener("click",()=>createDialog.showModal());
-$("#cancelCreate").addEventListener("click",()=>createDialog.close());
-$("#closeCreated").addEventListener("click",()=>createdDialog.close());
-$("#copyCreated").addEventListener("click",async()=>{
-  await navigator.clipboard.writeText($("#createdSerial").value);
-  showToast("Serial copied.");
-});
-async function sha256(text){
-  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
-  return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,"0")).join("");
-}
-$("#createSerial").addEventListener("click",async()=>{
-  const alphabet="ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-  const part=()=>Array.from({length:4},()=>alphabet[crypto.getRandomValues(new Uint32Array(1))[0]%alphabet.length]).join("");
-  const serial=`RSTM-${part()}-${part()}-${part()}`;
-  const device=$("#deviceInput").value.trim().toUpperCase();
-  data.serials.unshift({
-    id: crypto.randomUUID(),
-    app: $("#appSelect").value,
-    person: $("#personInput").value.trim() || "New serial",
-    serialHashSha256: await sha256("rstmmod-serial-"+serial),
-    last4: serial.slice(-4),
-    status: device ? "active" : "unused",
-    deviceCode: device,
-    firstOpenedAt: "", lastOpenedAt: "",
-    createdAt: new Date().toISOString()
-  });
-  try{
-    await saveData("Admin panel: create serial ending "+serial.slice(-4));
-    createDialog.close();
-    $("#createdSerial").value = serial;
-    createdDialog.showModal();
+
+  document.querySelectorAll("nav button").forEach((b) => b.addEventListener("click", () => {
+    document.querySelectorAll("nav button").forEach((x) => x.classList.remove("active"));
+    b.classList.add("active");
+    appFilter = b.dataset.filter;
     render();
-  }catch(err){showToast(err.message); await loadData();}
-});
-$("#signIn").addEventListener("click",signIn);
-$("#tokenInput").addEventListener("keydown",e=>{if(e.key==="Enter")signIn()});
-$("#signOut").addEventListener("click",()=>{
-  sessionStorage.removeItem("rstmmod-token"); token="";
-  $("#app").classList.add("hidden"); $("#login").classList.remove("hidden");
-});
-if(token) signIn();
+  }));
+  $("search").addEventListener("input", render);
+  $("statusFilter").addEventListener("change", render);
+
+  function askConfirm(title, text, action) {
+    $("confirmTitle").textContent = title;
+    $("confirmText").textContent = text;
+    confirmAction = action;
+    $("confirmDialog").showModal();
+  }
+  $("cancelConfirm").addEventListener("click", () => $("confirmDialog").close());
+  $("doConfirm").addEventListener("click", async () => {
+    $("confirmDialog").close();
+    if (confirmAction) { const a = confirmAction; confirmAction = null; await a(); }
+  });
+
+  $("rows").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-act]");
+    if (!b) return;
+    const s = serials.find((x) => x.id === b.dataset.id);
+    if (!s) return;
+    const name = "serial ending " + (s.serialLast4 || "????") + " (" + (s.note || s.app) + ")";
+    if (b.dataset.act === "toggle") {
+      const next = s.status === "disabled" ? "active" : "disabled";
+      askConfirm(
+        next === "disabled" ? "Disable this serial?" : "Enable this serial?",
+        next === "disabled"
+          ? "The " + name + " will stop working in the app right away."
+          : "The " + name + " will work in the app again.",
+        async () => {
+          try {
+            await fsMod.updateDoc(fsMod.doc(db, "serials", s.id), { status: next });
+            showToast("Serial ending " + (s.serialLast4 || "") + " is now " + next + ".");
+          } catch (err) { showToast("Failed: " + err.message); }
+        });
+    }
+    if (b.dataset.act === "reset") {
+      askConfirm(
+        "Reset device?",
+        "The " + name + " will be unlinked from its phone. First/last opened and open count start again, and the next phone that uses it becomes its device.",
+        async () => {
+          try {
+            await fsMod.updateDoc(fsMod.doc(db, "serials", s.id), {
+              deviceCode: "", firstSeenAt: null, lastSeenAt: null, openCount: 0
+            });
+            showToast("Device reset for serial ending " + (s.serialLast4 || "") + ".");
+          } catch (err) { showToast("Failed: " + err.message); }
+        });
+    }
+  });
+
+  async function sha256Hex(text) {
+    if (!crypto.subtle) throw new Error("This page must be opened over HTTPS (or localhost) to create serials safely.");
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+    return [...new Uint8Array(buf)].map((x) => x.toString(16).padStart(2, "0")).join("");
+  }
+  function makeSerial() {
+    const alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+    const part = () => {
+      const rnd = new Uint8Array(4);
+      crypto.getRandomValues(rnd);
+      return [...rnd].map((n) => alphabet[n % alphabet.length]).join("");
+    };
+    return `RSTM-${part()}-${part()}-${part()}`;
+  }
+
+  $("newSerial").addEventListener("click", () => {
+    $("createError").textContent = "";
+    $("createDialog").showModal();
+  });
+  $("cancelCreate").addEventListener("click", () => $("createDialog").close());
+
+  $("createForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const btn = $("createSerial");
+    btn.disabled = true;
+    btn.textContent = "Creating...";
+    $("createError").textContent = "";
+    try {
+      const serial = makeSerial();
+      const hash = await sha256Hex(serial);
+      const ref = fsMod.doc(db, "serials", hash);
+      const existing = await fsMod.getDoc(ref);
+      if (existing.exists()) throw new Error("That serial already exists. Try creating again.");
+      await fsMod.setDoc(ref, {
+        app: $("appSelect").value,
+        status: "active",
+        note: $("noteInput").value.trim() || "New serial",
+        serialLast4: serial.slice(-4),
+        deviceCode: $("deviceInput").value.trim(),
+        firstSeenAt: null,
+        lastSeenAt: null,
+        openCount: 0,
+        createdAt: fsMod.serverTimestamp(),
+        createdBy: auth.currentUser ? auth.currentUser.email : ""
+      });
+      $("createDialog").close();
+      $("noteInput").value = "";
+      $("deviceInput").value = "";
+      $("createdSerial").textContent = serial;
+      $("createdDialog").showModal();
+    } catch (err) {
+      console.error(err);
+      $("createError").textContent = "Could not create serial: " + err.message;
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "Create Serial";
+    }
+  });
+
+  $("copyCreated").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText($("createdSerial").textContent);
+      showToast("Serial copied. Send it to the user now.");
+    } catch {
+      showToast("Copy failed. Long-press the serial to copy it by hand.");
+    }
+  });
+  $("closeCreated").addEventListener("click", () => $("createdDialog").close());
+
+  $("seedButton").addEventListener("click", () => {
+    askConfirm(
+      "Add the 5 ready raCut serials?",
+      "The 5 raCut serials made earlier will be added to Firestore by their hashes, so they keep working. Any that are already there are left exactly as they are.",
+      async () => {
+        const btn = $("seedButton");
+        btn.disabled = true;
+        try {
+          let added = 0, skipped = 0;
+          for (const seed of SEED_SERIALS) {
+            const ref = fsMod.doc(db, "serials", seed.hash);
+            const snap = await fsMod.getDoc(ref);
+            if (snap.exists()) { skipped++; continue; }
+            await fsMod.setDoc(ref, {
+              app: "raCut",
+              status: "active",
+              note: "Ready serial",
+              serialLast4: seed.last4,
+              deviceCode: "",
+              firstSeenAt: null,
+              lastSeenAt: null,
+              openCount: 0,
+              createdAt: fsMod.serverTimestamp(),
+              createdBy: auth.currentUser ? auth.currentUser.email : ""
+            });
+            added++;
+          }
+          showToast(added + " ready serial(s) added, " + skipped + " already there.");
+        } catch (err) {
+          showToast("Seed failed: " + err.message);
+        } finally {
+          btn.disabled = false;
+        }
+      });
+  });
+}
 </script>
 </body>
 </html>
