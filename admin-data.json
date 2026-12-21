@@ -1,0 +1,68 @@
+{
+    "apps": [
+        "raCut",
+        "raInsta"
+    ],
+    "serials": [
+        {
+            "app": "raCut",
+            "createdAt": "2026-12-20T00:00:00.000Z",
+            "deviceCode": "",
+            "firstOpenedAt": "",
+            "id": "racut-ready-1",
+            "last4": "T9C9",
+            "lastOpenedAt": "",
+            "person": "Ready serial",
+            "serialHashSha256": "b9bbf9c62c4ece76d592dca4039b2e62d0381f979964cd0a7be0b0df219a762d",
+            "status": "unused"
+        },
+        {
+            "app": "raCut",
+            "createdAt": "2026-12-20T00:00:00.000Z",
+            "deviceCode": "",
+            "firstOpenedAt": "",
+            "id": "racut-ready-2",
+            "last4": "RTYK",
+            "lastOpenedAt": "",
+            "person": "Ready serial",
+            "serialHashSha256": "58c292236a729778d3f7bfb539fbb54b852f69c554bcede2a2b02ec91e575494",
+            "status": "unused"
+        },
+        {
+            "app": "raCut",
+            "createdAt": "2026-12-20T00:00:00.000Z",
+            "deviceCode": "",
+            "firstOpenedAt": "",
+            "id": "racut-ready-3",
+            "last4": "6XH5",
+            "lastOpenedAt": "",
+            "person": "Ready serial",
+            "serialHashSha256": "f021fc222c788bd849cf57f6dc0e7f4c2604ddd5d10f04807f8809dc7728b501",
+            "status": "unused"
+        },
+        {
+            "app": "raCut",
+            "createdAt": "2026-12-20T00:00:00.000Z",
+            "deviceCode": "",
+            "firstOpenedAt": "",
+            "id": "racut-ready-4",
+            "last4": "3VTT",
+            "lastOpenedAt": "",
+            "person": "Ready serial",
+            "serialHashSha256": "346c76c8c2edc637ea883f4704d4d91f82a149f6b321fe7bf6dd79c0c21fefd6",
+            "status": "unused"
+        },
+        {
+            "app": "raCut",
+            "createdAt": "2026-12-20T00:00:00.000Z",
+            "deviceCode": "",
+            "firstOpenedAt": "",
+            "id": "racut-ready-5",
+            "last4": "ZFKD",
+            "lastOpenedAt": "",
+            "person": "Ready serial",
+            "serialHashSha256": "83c76e3fdef65507a1609d07f0e06eb3f7df126b851b36b5e23b45661b0b56a7",
+            "status": "unused"
+        }
+    ]
+}
