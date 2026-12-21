@@ -279,6 +279,7 @@ function displayStatus(s) {
 if (!configIsSet) {
   $("setupGate").hidden = false;
 } else {
+  $("loginGate").hidden = false;
   init().catch((e) => {
     $("setupGate").hidden = false;
     console.error(e);
