@@ -1,12 +1,12 @@
 {
   "app": "raWhatsApp",
   "brand": "RstmMod",
-  "version": "0.27.8",
-  "release": "r8",
-  "changelog": "- Update inside the app: raWhatsApp checks for a new version when it opens and from Settings, and shows the new version name with what is new\n- Update now downloads the Setup file inside the app with progress, and you can cancel while it downloads\n- Before installing, the downloaded file is checked: its size, its SHA-256 hash and the RstmMod signature must all match, or the update stops with a clear error\n- After the check passes, Setup installs the new version, closes the old copy, and opens the new raWhatsApp by itself\n- When there is no new version, Settings clearly says you are up to date with your version name\n- If there is no internet, the update check shows a clear error and the app keeps working\n- The version name with r8 shows everywhere: installer, About, What's new, changelog and the Windows Apps list",
-  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.8-r8/raWhatsApp-v0.27.8-r8-Setup.exe",
-  "setup_sha256": "b11b0d5daefcc4d2a93fab0bb57dc2953f4a232d5ba1023dfdbbdf92e91582a5",
-  "setup_size": 44625600,
+  "version": "0.27.9",
+  "release": "r9",
+  "changelog": "- User Agreement on first launch: read the full agreement and tap I Agree to continue, or I Do Not Agree to close the app\n- Once you agree it does not ask again; if the agreement changes, it asks again\n- Read the User Agreement any time from Settings and About, with no internet needed\n- Setup asks you to agree to the User Agreement before installing\n- The version name with r9 shows everywhere: installer, About, What's new, changelog and the Windows Apps list",
+  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.9-r9/raWhatsApp-v0.27.9-r9-Setup.exe",
+  "setup_sha256": "7c0f49bef3e3443abaf4b0ce39321bdf2e83bece46bd084067024b040806c434",
+  "setup_size": 44697280,
   "telegram": "https://t.me/RstmMod",
   "url": "https://t.me/RstmMod",
   "mandatory": false
