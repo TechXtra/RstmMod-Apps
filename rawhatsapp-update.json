@@ -1,12 +1,12 @@
 {
   "app": "raWhatsApp",
   "brand": "RstmMod",
-  "version": "0.27.9",
-  "release": "r9",
-  "changelog": "- User Agreement on first launch: read the full agreement and tap I Agree to continue, or I Do Not Agree to close the app\n- Once you agree it does not ask again; if the agreement changes, it asks again\n- Read the User Agreement any time from Settings and About, with no internet needed\n- Setup asks you to agree to the User Agreement before installing\n- The version name with r9 shows everywhere: installer, About, What's new, changelog and the Windows Apps list",
-  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.9-r9/raWhatsApp-v0.27.9-r9-Setup.exe",
-  "setup_sha256": "7c0f49bef3e3443abaf4b0ce39321bdf2e83bece46bd084067024b040806c434",
-  "setup_size": 44697280,
+  "version": "0.27.10",
+  "release": "r10",
+  "changelog": "- Setup fixed: installing no longer fails at the end over a shortcut. The Desktop and Start Menu shortcuts are made in the real Desktop and Start Menu folders, including a OneDrive Desktop, and an old shortcut is replaced\n- If a shortcut cannot be created, Setup still finishes and shows a short note on the Finish screen instead of a long error\n- Finish screen choices before you close Setup: Create desktop shortcut (Recommended), Pin to taskbar (Recommended) and Add to Start menu, all ticked. Untick any of them and Setup removes it\n- If Windows does not let Setup pin raWhatsApp to the taskbar by itself, the Finish screen says how to pin it with a right-click. The install still finishes\n- Status fixed: \"Anonymous viewing active\" no longer shows when Extra Features is off, and anonymous viewing really stays off then. It only runs and shows when Extra Features is on\n- Status screen matches the theme: the empty area beside and below the list is no longer a separate black slab, the list auto-fits the window, and Publish is solid lime with black text\n- Light theme fixed: the chat area and the Status window now follow the theme, light with black text on Light, RstmLime and Messages light, and dark with white text on dark themes. No dark slate chat on a white theme, and text on lime bubbles is black\n- Icons are darker and clear in light themes: the voice message download and play icons are near-black on a solid disc instead of pale lime on white. The red missed-call icon is unchanged\n- The version name with r10 shows everywhere: installer, About, What's new, changelog and the Windows Apps list",
+  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.10-r10/raWhatsApp-v0.27.10-r10-Setup.exe",
+  "setup_sha256": "ad0f1c979bdf0043a4861851ba5714f4a9542290e0ed9a8640dd6df1fccaaa14",
+  "setup_size": 44724400,
   "telegram": "https://t.me/RstmMod",
   "url": "https://t.me/RstmMod",
   "mandatory": false
