@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "patterns": [
+    {
+      "file": "classic-nautical.svg",
+      "name": "Classic Nautical",
+      "category": "Classic",
+      "size": 10821
+    },
+    {
+      "file": "classic-desk.svg",
+      "name": "Classic Desk",
+      "category": "Classic",
+      "size": 10774
+    },
+    {
+      "file": "classic-time.svg",
+      "name": "Classic Time",
+      "category": "Classic",
+      "size": 11924
+    },
+    {
+      "file": "classic-play.svg",
+      "name": "Classic Play",
+      "category": "Classic",
+      "size": 8139
+    },
+    {
+      "file": "classic-home.svg",
+      "name": "Classic Home",
+      "category": "Classic",
+      "size": 11774
+    },
+    {
+      "file": "rstmmod-vault.svg",
+      "name": "RstmMod Vault",
+      "category": "RstmMod",
+      "size": 11413
+    },
+    {
+      "file": "rstmmod-token.svg",
+      "name": "RstmMod Token",
+      "category": "RstmMod",
+      "size": 9781
+    },
+    {
+      "file": "rstmmod-glitch.svg",
+      "name": "RstmMod Glitch",
+      "category": "RstmMod",
+      "size": 11333
+    },
+    {
+      "file": "rstmmod-signal.svg",
+      "name": "RstmMod Signal",
+      "category": "RstmMod",
+      "size": 10805
+    },
+    {
+      "file": "rstmmod-monogram.svg",
+      "name": "RstmMod Monogram",
+      "category": "RstmMod",
+      "size": 12000
+    },
+    {
+      "file": "geometric-pentagons.svg",
+      "name": "Geometric Pentagons",
+      "category": "Geometric",
+      "size": 13611
+    },
+    {
+      "file": "geometric-cubes.svg",
+      "name": "Geometric Cubes",
+      "category": "Geometric",
+      "size": 13496
+    },
+    {
+      "file": "geometric-scallops.svg",
+      "name": "Geometric Scallops",
+      "category": "Geometric",
+      "size": 9598
+    },
+    {
+      "file": "geometric-venn.svg",
+      "name": "Geometric Venn",
+      "category": "Geometric",
+      "size": 14711
+    },
+    {
+      "file": "geometric-spiral-squares.svg",
+      "name": "Geometric Spiral Squares",
+      "category": "Geometric",
+      "size": 10155
+    },
+    {
+      "file": "floral-lotus.svg",
+      "name": "Floral Lotus",
+      "category": "Floral",
+      "size": 6995
+    },
+    {
+      "file": "floral-sakura.svg",
+      "name": "Floral Sakura",
+      "category": "Floral",
+      "size": 10449
+    },
+    {
+      "file": "floral-lavender.svg",
+      "name": "Floral Lavender",
+      "category": "Floral",
+      "size": 16118
+    },
+    {
+      "file": "floral-berries.svg",
+      "name": "Floral Berries",
+      "category": "Floral",
+      "size": 11046
+    },
+    {
+      "file": "floral-palm.svg",
+      "name": "Floral Palm",
+      "category": "Floral",
+      "size": 10080
+    },
+    {
+      "file": "music-strings.svg",
+      "name": "Music Strings",
+      "category": "Music",
+      "size": 6361
+    },
+    {
+      "file": "music-brass.svg",
+      "name": "Music Brass",
+      "category": "Music",
+      "size": 11516
+    },
+    {
+      "file": "music-retro.svg",
+      "name": "Music Retro",
+      "category": "Music",
+      "size": 11876
+    },
+    {
+      "file": "music-rhythm.svg",
+      "name": "Music Rhythm",
+      "category": "Music",
+      "size": 10474
+    },
+    {
+      "file": "space-constellation.svg",
+      "name": "Space Constellation",
+      "category": "Space",
+      "size": 13209
+    },
+    {
+      "file": "space-eclipse.svg",
+      "name": "Space Eclipse",
+      "category": "Space",
+      "size": 11441
+    },
+    {
+      "file": "space-station.svg",
+      "name": "Space Station",
+      "category": "Space",
+      "size": 7826
+    },
+    {
+      "file": "space-asteroids.svg",
+      "name": "Space Asteroids",
+      "category": "Space",
+      "size": 10570
+    },
+    {
+      "file": "space-nebula.svg",
+      "name": "Space Nebula",
+      "category": "Space",
+      "size": 10445
+    },
+    {
+      "file": "food-burger.svg",
+      "name": "Food Burger",
+      "category": "Food",
+      "size": 11331
+    },
+    {
+      "file": "food-sushi.svg",
+      "name": "Food Sushi",
+      "category": "Food",
+      "size": 11759
+    },
+    {
+      "file": "food-fruit.svg",
+      "name": "Food Fruit",
+      "category": "Food",
+      "size": 11757
+    },
+    {
+      "file": "food-breakfast.svg",
+      "name": "Food Breakfast",
+      "category": "Food",
+      "size": 11826
+    },
+    {
+      "file": "food-snacks.svg",
+      "name": "Food Snacks",
+      "category": "Food",
+      "size": 8072
+    },
+    {
+      "file": "nature-desert.svg",
+      "name": "Nature Desert",
+      "category": "Nature",
+      "size": 10844
+    },
+    {
+      "file": "nature-waterfall.svg",
+      "name": "Nature Waterfall",
+      "category": "Nature",
+      "size": 11611
+    },
+    {
+      "file": "nature-autumn.svg",
+      "name": "Nature Autumn",
+      "category": "Nature",
+      "size": 11003
+    },
+    {
+      "file": "nature-crystals.svg",
+      "name": "Nature Crystals",
+      "category": "Nature",
+      "size": 11751
+    },
+    {
+      "file": "nature-meadow.svg",
+      "name": "Nature Meadow",
+      "category": "Nature",
+      "size": 8384
+    },
+    {
+      "file": "animals-safari.svg",
+      "name": "Animals Safari",
+      "category": "Animals",
+      "size": 7279
+    },
+    {
+      "file": "animals-polar.svg",
+      "name": "Animals Polar",
+      "category": "Animals",
+      "size": 12126
+    },
+    {
+      "file": "animals-forest.svg",
+      "name": "Animals Forest",
+      "category": "Animals",
+      "size": 11164
+    },
+    {
+      "file": "animals-deep-sea.svg",
+      "name": "Animals Deep Sea",
+      "category": "Animals",
+      "size": 10926
+    },
+    {
+      "file": "animals-garden.svg",
+      "name": "Animals Garden",
+      "category": "Animals",
+      "size": 13252
+    },
+    {
+      "file": "sports-cricket.svg",
+      "name": "Sports Cricket",
+      "category": "Sports",
+      "size": 11486
+    },
+    {
+      "file": "sports-archery.svg",
+      "name": "Sports Archery",
+      "category": "Sports",
+      "size": 10604
+    },
+    {
+      "file": "sports-boxing.svg",
+      "name": "Sports Boxing",
+      "category": "Sports",
+      "size": 8015
+    },
+    {
+      "file": "sports-golf.svg",
+      "name": "Sports Golf",
+      "category": "Sports",
+      "size": 10460
+    },
+    {
+      "file": "tech-gaming.svg",
+      "name": "Tech Gaming",
+      "category": "Tech",
+      "size": 11505
+    },
+    {
+      "file": "tech-drone.svg",
+      "name": "Tech Drone",
+      "category": "Tech",
+      "size": 7964
+    },
+    {
+      "file": "tech-vr.svg",
+      "name": "Tech VR",
+      "category": "Tech",
+      "size": 11786
+    },
+    {
+      "file": "tech-server.svg",
+      "name": "Tech Server",
+      "category": "Tech",
+      "size": 10488
+    },
+    {
+      "file": "islamic-geometric-twelve-star.svg",
+      "name": "Islamic Geometric Twelve Star",
+      "category": "Islamic Geometric",
+      "size": 9186
+    },
+    {
+      "file": "islamic-geometric-hex-lattice.svg",
+      "name": "Islamic Geometric Hex Lattice",
+      "category": "Islamic Geometric",
+      "size": 14109
+    },
+    {
+      "file": "islamic-geometric-mashrabiya.svg",
+      "name": "Islamic Geometric Mashrabiya",
+      "category": "Islamic Geometric",
+      "size": 9476
+    },
+    {
+      "file": "islamic-geometric-arabesque.svg",
+      "name": "Islamic Geometric Arabesque",
+      "category": "Islamic Geometric",
+      "size": 14661
+    },
+    {
+      "file": "minimal-ticks.svg",
+      "name": "Minimal Ticks",
+      "category": "Minimal",
+      "size": 13424
+    },
+    {
+      "file": "minimal-corners.svg",
+      "name": "Minimal Corners",
+      "category": "Minimal",
+      "size": 10795
+    },
+    {
+      "file": "minimal-semicircles.svg",
+      "name": "Minimal Semicircles",
+      "category": "Minimal",
+      "size": 14652
+    },
+    {
+      "file": "minimal-ellipses.svg",
+      "name": "Minimal Ellipses",
+      "category": "Minimal",
+      "size": 8948
+    }
+  ]
+}
