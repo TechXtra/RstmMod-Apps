@@ -1,12 +1,12 @@
 {
   "app": "raWhatsApp",
   "brand": "RstmMod",
-  "version": "0.27.14",
-  "release": "r14",
-  "changelog": "- App Lock icon changed to the new design: the WhatsApp bubble and handset with the padlock cut into its lower-right edge, a solid padlock body and a keyhole, drawn as an SVG vector mark, not an image file\n- Chat Lock and Locked chats icon changed to the new design: a squared rounded bubble without the handset, its right edge curving into a notch around the same solid padlock with a keyhole, also an SVG vector mark\n- Both lock icons replace the old ones everywhere they appear: the side rail, chat menus, Settings, the lock screen and Locked chats. They stay clean and recognisable at small sizes down to 16px and take the theme colour on light, dark, lime and Native themes\n- The version name with r14 shows everywhere: installer, About, What's new, changelog and the Windows Apps list",
-  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.14-r14/raWhatsApp-v0.27.14-r14-Setup.exe",
-  "setup_sha256": "ec184bcfa42e9091ab0f1b5df58b28291ec987eb6def384a68ff2e9e27fcecb6",
-  "setup_size": 44243136,
+  "version": "0.27.15",
+  "release": "r15",
+  "changelog": "- App Lock and Chat Lock icons redrawn measured from the design sheets: bubble shape, cut-in padlock size and place, keyhole and line thickness now match the sheet, checked with an overlay comparison at the same size\n- Both lock icons stay clean and recognisable at small sizes down to 16px and take the theme colour on light, dark, lime and Native themes\n- The version name with r15 shows everywhere: installer, About, What's new, changelog and the Windows Apps list",
+  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.15-r15/raWhatsApp-v0.27.15-r15-Setup.exe",
+  "setup_sha256": "25fa847916c52e654bfa9d41d223ec33aca7a111a1ba3fb49fdb0afaadd9ba8f",
+  "setup_size": 44394392,
   "telegram": "https://t.me/RstmMod",
   "url": "https://t.me/RstmMod",
   "mandatory": false
