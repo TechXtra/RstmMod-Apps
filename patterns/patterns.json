@@ -362,76 +362,76 @@
       "size": 8948
     },
     {
-      "file": "coding-brackets.svg",
-      "name": "Coding Brackets",
+      "file": "coding-mixed-1.svg",
+      "name": "Coding Mixed 1",
       "category": "Coding",
-      "size": 10920
+      "size": 12625
     },
     {
-      "file": "coding-terminal.svg",
-      "name": "Coding Terminal",
+      "file": "coding-mixed-2.svg",
+      "name": "Coding Mixed 2",
       "category": "Coding",
-      "size": 11134
+      "size": 17103
     },
     {
-      "file": "coding-binary.svg",
-      "name": "Coding Binary",
+      "file": "coding-mixed-3.svg",
+      "name": "Coding Mixed 3",
       "category": "Coding",
-      "size": 13940
+      "size": 17641
     },
     {
-      "file": "coding-circuit.svg",
-      "name": "Coding Circuit",
+      "file": "coding-mixed-4.svg",
+      "name": "Coding Mixed 4",
       "category": "Coding",
-      "size": 10703
+      "size": 11897
     },
     {
-      "file": "coding-chip.svg",
-      "name": "Coding Chip",
+      "file": "coding-mixed-5.svg",
+      "name": "Coding Mixed 5",
       "category": "Coding",
-      "size": 11310
+      "size": 15286
     },
     {
-      "file": "coding-keyboard.svg",
-      "name": "Coding Keyboard",
+      "file": "coding-mixed-6.svg",
+      "name": "Coding Mixed 6",
       "category": "Coding",
-      "size": 7687
+      "size": 14276
     },
     {
-      "file": "coding-bug.svg",
-      "name": "Coding Bug",
+      "file": "coding-mixed-7.svg",
+      "name": "Coding Mixed 7",
       "category": "Coding",
-      "size": 11900
+      "size": 13525
     },
     {
-      "file": "coding-git-branch.svg",
-      "name": "Coding Git Branch",
+      "file": "coding-mixed-8.svg",
+      "name": "Coding Mixed 8",
       "category": "Coding",
-      "size": 10968
+      "size": 16411
     },
     {
-      "file": "coding-database.svg",
-      "name": "Coding Database",
+      "file": "coding-mixed-9.svg",
+      "name": "Coding Mixed 9",
       "category": "Coding",
-      "size": 13082
+      "size": 18678
     },
     {
-      "file": "coding-cloud.svg",
-      "name": "Coding Cloud",
+      "file": "coding-mixed-10.svg",
+      "name": "Coding Mixed 10",
       "category": "Coding",
-      "size": 11002
+      "size": 12233
     },
     {
-      "file": "coding-ai-robot.svg",
-      "name": "Coding AI Robot",
+      "file": "coding-mixed-11.svg",
+      "name": "Coding Mixed 11",
       "category": "Coding",
-      "size": 11966
+      "size": 16437
     },
     {
-      "file": "coding-rust-crab.svg",
-      "name": "Coding Rust Crab",
+      "file": "coding-mixed-12.svg",
+      "name": "Coding Mixed 12",
       "category": "Coding",
-      "size": 8223
+      "size": 16779
     }
   ]
 }
