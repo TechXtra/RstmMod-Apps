@@ -1,12 +1,12 @@
 {
   "app": "raWhatsApp",
   "brand": "RstmMod",
-  "version": "0.27.15",
-  "release": "r15",
-  "changelog": "- App Lock and Chat Lock icons redrawn measured from the design sheets: bubble shape, cut-in padlock size and place, keyhole and line thickness now match the sheet, checked with an overlay comparison at the same size\n- Both lock icons stay clean and recognisable at small sizes down to 16px and take the theme colour on light, dark, lime and Native themes\n- The version name with r15 shows everywhere: installer, About, What's new, changelog and the Windows Apps list",
-  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.15-r15/raWhatsApp-v0.27.15-r15-Setup.exe",
-  "setup_sha256": "25fa847916c52e654bfa9d41d223ec33aca7a111a1ba3fb49fdb0afaadd9ba8f",
-  "setup_size": 44394392,
+  "version": "0.27.16",
+  "release": "r16",
+  "changelog": "- App Lock and Chat Lock icons are now the exact SVG files from the design pack: App Lock is the handset bubble with the padlock cut into its edge, Chat Lock is the minimal squared bubble with the same cut-in padlock. The earlier redrawn icons are gone\n- Both icons replace the old ones everywhere: the side rail, chat menus, Settings, the lock screen and Locked chats. The shape is unchanged from the SVG files; only the colour follows the theme on light, dark, lime and Native themes, and they stay recognisable at small sizes\n- Pattern set button fixed: a big lime Set pattern button with black text now always shows under the wallpaper preview, instead of appearing only after a change. Changing Pattern blur and pressing Set pattern puts that blur on the chat, and blur at 0% shows the pattern sharp with no blur\n- Pattern alignment options: Straight, Angled with rows running diagonally, Random with motifs scattered, and Fibonacci angles spiralling out. Pick one in Set chat wallpaper, see it in the preview at once, press Set pattern to put it on the chat\n- The version name with r16 shows everywhere: installer, About, What's new, changelog and the Windows Apps list",
+  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.16-r16/raWhatsApp-v0.27.16-r16-Setup.exe",
+  "setup_sha256": "8632763541f4f026bfa86cf171711fb6d21322b7ed90355a86d8f6bf79d519d7",
+  "setup_size": 44251312,
   "telegram": "https://t.me/RstmMod",
   "url": "https://t.me/RstmMod",
   "mandatory": false
