@@ -1,13 +1,10 @@
 {
-  "app": "raWhatsApp",
-  "brand": "RstmMod",
-  "version": "0.27.21",
-  "release": "r21",
-  "changelog": "What's New\n- Your existing login and archive open again after updating; no Start over, no data loss.\nImprovements\n- The real metallic punch logo shows everywhere: Agreement, login, Title Bar, About, tray and installer.\nBug Fixes\n- The archive key is read under its original keyring name again, with the r20 name kept as a fallback.\n- Settings from older releases load fully, so the accepted User Agreement is not asked again.\n- The version name with r21 shows everywhere: installer, About, What's new, changelog and the Windows Apps list.",
-  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.21-r21/raWhatsApp-v0.27.21-r21-Setup.exe",
-  "setup_sha256": "fb790c4a20bc2d5d907ca59df7ca9caaf0b260be973ca82434d635b703efe1ce",
-  "setup_size": 44257912,
+  "version": "0.27.22",
+  "release": "r22",
+  "changelog": "### What's New\n- Settings is back in full: category navigation and search, with Appearance, Chats, Notifications, Privacy, Files & Storage, RstmMod Features, Extra GB Mode and About.\n- Extra GB Mode has its own section and switch, separate from RstmMod Features, with consent before it turns on.\n\n### Improvements\n- The pattern is only in the top window strip with the minimise, maximise and close buttons: minimal opacity, logo and name at the left, same size. No pattern on the chat header.\n- The logo background is transparent with clean edges on every theme.\n- Left rail icons are one size in one line.\n- Filter chips wrap, so Groups is never cut off.\n- The shortcut hint under the composer is smaller and off by default; hide or show it from Keyboard shortcuts.\n\n### Bug Fixes\n- The chat icon is the original chat icon again, not the logo.\n- The logo and name no longer sit centred over the chat or Settings header, and the dot pattern is off the chat header.\n- The version name with r22 shows everywhere: installer, About, What's new, changelog and the Windows Apps list.\n",
+  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.22-r22/raWhatsApp-v0.27.22-r22-Setup.exe",
+  "setup_sha256": "3cfd8dcf256e67a4a0d22a5465922bec5b2f6469e10883740b3764094e17c6b6",
+  "setup_size": 45460088,
   "telegram": "https://t.me/RstmMod",
-  "url": "https://t.me/RstmMod",
   "mandatory": false
 }
