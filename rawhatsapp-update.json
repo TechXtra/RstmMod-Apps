@@ -1,12 +1,12 @@
 {
   "app": "raWhatsApp",
   "brand": "RstmMod",
-  "version": "0.27.20",
-  "release": "r20",
-  "changelog": "What's New\n- Update notes now show clean What's New, Improvements and Bug Fixes headings, with every point aligned in one column.\n- The update notes list scrolls, so no point is cut off.\n- Communities and Channels now live inside Updates, with Status ring segments per status.\n- Chat icon opens Personal Chats, shown selected.\nImprovements\n- Download progress shows percent, MB done, MB/s speed and time left together.\n- The main update button is lime with black text, matching the RstmMod theme.\n- Title Bar shows its pattern, logo and name in one strip, minimal opacity, season auto-set.\n- Appearance studio is a clean card gallery: font cards, colour picker, bubble cards, Title Bar patterns.\n- Left rail icons are one size in one line, badge clear in the corner.\n- The menu mark is three vertical dots.\nBug Fixes\n- Markdown marks no longer show in the update notes.\n- Paragraph alignment in What's New is fixed; wrapped lines stay under their own point.\n- The technical Detected system line is removed from the update card.\n- Chat pattern stays still; pattern animation is off. Live wallpaper animation stays separate.\n- The empty strip under Tab Mode and Split Mode is gone; search and menu sit in the Title Bar line.\n- Copy excerpt is now named Copy selected text.\n- The version name with r20 shows everywhere: installer, About, What's new, changelog and the Windows Apps list.",
-  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.20-r20/raWhatsApp-v0.27.20-r20-Setup.exe",
-  "setup_sha256": "aa3e57e0251e1bdc12eefdb80cbd8a98d8b000450b708ca64f79b1adace4dabf",
-  "setup_size": 43223216,
+  "version": "0.27.21",
+  "release": "r21",
+  "changelog": "What's New\n- Your existing login and archive open again after updating; no Start over, no data loss.\nImprovements\n- The real metallic punch logo shows everywhere: Agreement, login, Title Bar, About, tray and installer.\nBug Fixes\n- The archive key is read under its original keyring name again, with the r20 name kept as a fallback.\n- Settings from older releases load fully, so the accepted User Agreement is not asked again.\n- The version name with r21 shows everywhere: installer, About, What's new, changelog and the Windows Apps list.",
+  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.21-r21/raWhatsApp-v0.27.21-r21-Setup.exe",
+  "setup_sha256": "fb790c4a20bc2d5d907ca59df7ca9caaf0b260be973ca82434d635b703efe1ce",
+  "setup_size": 44257912,
   "telegram": "https://t.me/RstmMod",
   "url": "https://t.me/RstmMod",
   "mandatory": false
