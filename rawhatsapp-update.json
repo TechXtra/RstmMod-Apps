@@ -1,10 +1,13 @@
 {
-  "version": "0.27.22",
-  "release": "r22",
-  "changelog": "### What's New\n- Settings is back in full: category navigation and search, with Appearance, Chats, Notifications, Privacy, Files & Storage, RstmMod Features, Extra GB Mode and About.\n- Extra GB Mode has its own section and switch, separate from RstmMod Features, with consent before it turns on.\n\n### Improvements\n- The pattern is only in the top window strip with the minimise, maximise and close buttons: minimal opacity, logo and name at the left, same size. No pattern on the chat header.\n- The logo background is transparent with clean edges on every theme.\n- Left rail icons are one size in one line.\n- Filter chips wrap, so Groups is never cut off.\n- The shortcut hint under the composer is smaller and off by default; hide or show it from Keyboard shortcuts.\n\n### Bug Fixes\n- The chat icon is the original chat icon again, not the logo.\n- The logo and name no longer sit centred over the chat or Settings header, and the dot pattern is off the chat header.\n- The version name with r22 shows everywhere: installer, About, What's new, changelog and the Windows Apps list.\n",
-  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.22-r22/raWhatsApp-v0.27.22-r22-Setup.exe",
-  "setup_sha256": "3cfd8dcf256e67a4a0d22a5465922bec5b2f6469e10883740b3764094e17c6b6",
-  "setup_size": 45460088,
+  "app": "raWhatsApp",
+  "brand": "RstmMod",
+  "version": "0.27.17",
+  "release": "r17",
+  "changelog": "- Tab Mode is here: turn it on from the switch at the top of the chat window or in Settings, RstmMod Features, both switches are the same. Open chats become tabs with photo, name and a close mark, a new tab button adds the next chat, and you switch between chats in one click without going back. A message in a background tab puts an unread mark on that tab. Turn Tab Mode off and the old layout returns; your tabs are remembered for next time\n- Tab popup view: hover a tab and a small popup shows the photo, name, last message and time. Drag the popup and it snaps to the nearest corner, it can shrink to a small chip and grow back, and its swap button exchanges it with the open chat. The Tab Mode and popup icons are the exact SVG files from the design pack, with the card shuffle, hover fan, One Focus, new tab pop and unread ping motion built in Rust\n- Lock icon motion: on the lock screen the App Lock icon now moves like the design studio: the shackle lifts and swings while your PIN is checked, the keyhole turns, a wrong PIN shakes the icon red with a low buzz, Windows Hello waiting shows a fingerprint scan line, and the lock sounds are made in the app itself, with a Sound switch and volume slider in Settings, RstmMod Features, which also controls the Tab Mode and popup sounds\n- Locked chats card fixed: the card content and number pad sit in the centre, the Chat Lock icon shows at the top of the card, and the Open locked chats button text stays clear and readable before the PIN is complete. The same faded button fault was fixed on I Agree, Get a code and Save contact\n- App Lock now locks when you minimise the window and when you close or exit to the tray: coming back asks for the PIN again\n- Notifications fixed: chats muted on the phone, group and channel included, still never notify, and everything else now does. Archived chats and a stale Windows display-off reading no longer swallow notifications\n- The version name with r17 shows everywhere: installer, About, What's new, changelog and the Windows Apps list",
+  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.17-r17/raWhatsApp-v0.27.17-r17-Setup.exe",
+  "setup_sha256": "5a9502f378adcb0dc723108b0c5b58c46c990384415949805ec45896fead9e05",
+  "setup_size": 44420784,
   "telegram": "https://t.me/RstmMod",
+  "url": "https://t.me/RstmMod",
   "mandatory": false
 }
