@@ -1,12 +1,12 @@
 {
   "app": "raWhatsApp",
   "brand": "RstmMod",
-  "version": "0.27.26",
-  "release": "r26",
-  "changelog": "### Bug Fixes\n\n- Fixed raWhatsApp not opening after the r25 update: the Windows taskbar jump list now runs on its own thread and can never stop the app opening.\n- If opening ever fails, raWhatsApp now shows the reason and writes a crash file instead of closing silently.\n- The version name with r26 shows everywhere: installer, About, What's new, changelog and the Windows Apps list.",
-  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.26-r26/raWhatsApp-v0.27.26-r26-Setup.exe",
-  "setup_sha256": "740dca115663becbec80493ed71138b73a0ec67d9d627d95526c7dd61dbf36d7",
-  "setup_size": 45520048,
+  "version": "0.27.27",
+  "release": "r27",
+  "changelog": "### What's New\n\n- The lock screen is the real PIN pad in Apple style: six dots, round number keys with letters, round fingerprint button, colours matching your theme, and a wrong PIN fills every dot red. A numeric password becomes a PIN by itself; a password with letters keeps a small Use password link.\n- Tab Mode is Chrome style: tabs across the whole strip, shrinking to fit, close mark on each tab, plus after the last tab. The Tab and Split buttons always sit in the chatbar, on or off.\n- Appearance has the full chat pattern gallery: 124 patterns, Load more, preview with Set pattern and Cancel, blur, density, size and alignment. Every Appearance section stands apart with its own gap.\n\n### Improvements\n\n- App icon colours are bright and clean, each colour clearly its own, with the metallic grain smoothed.\n- Apply appearance stays fixed at the top of Appearance, clear of the phone fingerprint section, which now says plainly it does not work yet until the companion phone app exists.\n- The Extra GB Mode warning matches your theme; red stays only on the danger line.\n- Licenses sits centred under the About buttons.\n- Split Choose a chat filters run Recent, Chats, Pinned, Unread, Groups, Channels, Updates last, and Recent never shows channels.\n- Privacy shows Lock after with Immediately, Lock on minimise, Lock on exit, Chat Lock and the Windows Hello switch, always visible.\n- Window buttons answer the mouse: minimise and maximise get a clear theme wash, Close stays red.\n- Log out and Delete turn clearly red on hover, in the profile and in every menu.\n- Light motion everywhere: buttons, menus, tabs, chat rows, switches and icon buttons ease on hover and press, the same way across the app.\n- The chosen theme and chat pattern now really cover the lock screen, in every theme, with no old colour left anywhere.\n\n### Bug Fixes\n\n- Tab Mode works from the chatbar button and every open tab stays visible, however narrow the window.\n- The version name with r27 shows everywhere: installer, About, What's new, changelog and the Windows Apps list.",
+  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.27-r27/raWhatsApp-v0.27.27-r27-Setup.exe",
+  "setup_sha256": "8828da6d16c0ae6678713868aed9896161c6317b51de610b322b7550ab808b75",
+  "setup_size": 45529496,
   "telegram": "https://t.me/RstmMod",
   "url": "https://t.me/RstmMod",
   "mandatory": false
