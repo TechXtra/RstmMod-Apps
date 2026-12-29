@@ -1,12 +1,12 @@
 {
   "app": "raWhatsApp",
   "brand": "RstmMod",
-  "version": "0.27.25",
-  "release": "r25",
-  "changelog": "### What's New\n\n- Appearance Studio is rebuilt: live preview in the real theme colours, search, clear Apply and Cancel at the top, and every font card shows its own sample line.\n- Status opens in theme colours with the left rail still showing; tapping a person opens their status directly, with previous, next and close.\n- Right-clicking raWhatsApp on the Windows taskbar now shows Open raWhatsApp.\n- The left navbar shows names under the icons: Chats, Calls, Updates, Communities, AppLock and Settings.\n- Settings is a straight family list with no small group headings, and Log out is clear in the profile menu.\n- About shows raWhatsApp by RstmMod, with the original makers credited inside Licenses.\n\n### Improvements\n\n- The chat pattern is a light doodle in the theme colour, with no big sharp geometric shapes.\n- The Title Bar is one layer: pattern, logo, name and window buttons together, always at the very top.\n- WhatsApp Light and WhatsApp Dark match WhatsApp exactly, with no lime.\n\n### Bug Fixes\n\n- Status is no longer a black empty screen, the left rail no longer disappears, and the top is not cut off.\n- Split Mode right pane is the whole real chat in the same colours, with no warning screen and no doubled name.\n- The login QR card, its caption and buttons are not cut off, and the User Agreement no longer covers the whole chat.\n- The version name with r25 shows everywhere: installer, About, What's new, changelog and the Windows Apps list.",
-  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.25-r25/raWhatsApp-v0.27.25-r25-Setup.exe",
-  "setup_sha256": "e066eca1944228af9d2086671fea3968f13d2708cbe9603b57e57c9dffbe7a05",
-  "setup_size": 45519552,
+  "version": "0.27.26",
+  "release": "r26",
+  "changelog": "### Bug Fixes\n\n- Fixed raWhatsApp not opening after the r25 update: the Windows taskbar jump list now runs on its own thread and can never stop the app opening.\n- If opening ever fails, raWhatsApp now shows the reason and writes a crash file instead of closing silently.\n- The version name with r26 shows everywhere: installer, About, What's new, changelog and the Windows Apps list.",
+  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.26-r26/raWhatsApp-v0.27.26-r26-Setup.exe",
+  "setup_sha256": "740dca115663becbec80493ed71138b73a0ec67d9d627d95526c7dd61dbf36d7",
+  "setup_size": 45520048,
   "telegram": "https://t.me/RstmMod",
   "url": "https://t.me/RstmMod",
   "mandatory": false
