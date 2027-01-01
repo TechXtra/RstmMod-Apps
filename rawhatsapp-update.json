@@ -1,12 +1,12 @@
 {
   "app": "raWhatsApp",
   "brand": "RstmMod",
-  "version": "0.27.29",
-  "release": "r29",
-  "changelog": "### What's New\n- raWhatsApp Offline AI: transcribe voice notes, dictate in the composer, caption downloaded videos and translate messages and whole chats, all on this PC. Language packs download on demand in Settings, Offline AI. Nothing is sent anywhere.\n- Translate Chat bar over every conversation: whole chat auto-translates to your chosen language, new messages too, with Show original.\n\n### Improvements\n- Offline AI has its own Settings page inside RstmMod Features, with pack sizes, download progress and delete.\n- Transcripts and translations are remembered on this PC and can be copied.\n\n### Bug Fixes\n- Undownloaded photos and albums show the real blurred preview with a readable size pill and HD chip, and PDF rows show name, pages and size.\n- The huge circle in the chat pattern is gone; the pattern stays light and small.\n- Version r29 shows everywhere.",
-  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.29-r29/raWhatsApp-v0.27.29-r29-Setup.exe",
-  "setup_sha256": "f41daa03894c7ff49a6190beaf59976fa18952908cf4d5c67d1c0ca48e6a3818",
-  "setup_size": 45352112,
+  "version": "0.27.30",
+  "release": "r30",
+  "changelog": "### What's New\n- Translate into every TinyASR language: search and pick in the chat bar or Settings, Offline AI, and your choice is remembered.\n- Language packs download from the chat and composer themselves, with progress in the bar. No trip to Settings first.\n- One message translates alone from its hover Translate button or right-click menu, with Show original.\n\n### Improvements\n- New clear icons for Translate, Offline AI and Dictate, one size and one stroke everywhere. Dictate is a labelled pill.\n- The translate bar tells the truth: downloading, translating, failed with Retry, translated only when ready.\n\n### Bug Fixes\n- Fixed chat translation staying in English under a Hindi label: both language packs are fetched, newest messages first, model loads once, links stay exact.\n- Fixed dictation only saying download a voice pack in Settings: the pack downloads from the composer.\n- Fixed undownloaded photos and videos showing a grey box: real blurred previews, damaged thumbnails repaired.\n- Version r30 shows everywhere.\n\nPC test pending.",
+  "setup_url": "https://github.com/TechXtra/RstmMod-Apps/releases/download/rawhatsapp-v0.27.30-r30/raWhatsApp-v0.27.30-r30-Setup.exe",
+  "setup_sha256": "12057f875678bed85ed53efb978bf899de9e214c63818072b7a68ed2655d15c3",
+  "setup_size": 45376688,
   "telegram": "https://t.me/RstmMod",
   "url": "https://t.me/RstmMod",
   "mandatory": false
